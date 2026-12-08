@@ -1,4 +1,8 @@
-# 原付女子 3D - カブと、空と、私の10円。 (`cub-girl-touring-game`)
+# 原付女子 (Cub Girl Touring Game)
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/f902461d-b9de-4da0-8686-2f8d41a6c474" />
+
+- [GitHubページ](https://corevale-com.github.io/cub-girl-touring-game/)
 
 Three.js を用いた 3D ロードトリップ・サバイバルゲームです。  
 相棒のスーパーカブ50にまたがり、起伏やカーブのある国道を旅しながら、燃料・空腹・清潔・心境・体調を管理して旅を続けます。
